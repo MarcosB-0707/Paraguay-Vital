@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V-Neurokafe - Paraguay Vital</title>
+  <link rel="icon" href="../assets/images/logo.png" type="image/x-icon">
+  <meta name="description" content="Neurokafe de Vital Health es el café gourmet adaptógeno que mejora el enfoque mental y proporciona energía sostenida.">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-product-id="v-neurokafe">
+  <nav class="navbar">
+    <div class="container">
+      <a href="../index.html" class="navbar-logo">
+        <div class="logo-icon">
+          <img src="../assets/images/logo.png" alt="Paraguay Vital Logo">
+        </div>
+        <span>Paraguay Vital</span>
+      </a>
+      <div class="navbar-links">
+        <a href="catalogo.html">Productos</a>
+        <a href="../index.html#contacto">Contacto</a>
+      </div>
+      <div class="navbar-actions">
+        <button class="cart-btn" aria-label="Carrito">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 6h15l-1.5 9h-12z"></path>
+            <circle cx="9" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+            <path d="M6 6L5 3H2"></path>
+          </svg>
+          <span class="cart-count" style="display: none;">0</span>
+        </button>
+        <button class="menu-btn" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="cart-overlay"></div>
+  <div class="cart-drawer">
+    <div class="cart-header">
+      <h3 class="cart-title">Tu Carrito</h3>
+      <button class="cart-close" aria-label="Cerrar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-items">
+      <div class="cart-empty">
+        <div class="cart-empty-icon">🛒</div>
+        <p>Tu carrito está vacío</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span class="cart-subtotal-value">Gs. 0</span>
+      </div>
+      <div class="cart-total">
+        <span class="cart-total-label">TOTAL</span>
+        <span class="cart-total-value">Gs. 0</span>
+      </div>
+      <button class="cart-btn-checkout">Realizar Pedido</button>
+      <button class="cart-btn-continue">Seguir comprando</button>
+    </div>
+  </div>
+
+  <main class="product-page">
+    <div class="container">
+      <div class="product-layout">
+        <div class="product-gallery">
+          <div class="product-main-image">
+            <img src="../assets/images/products/v-neurokafe-portada.png" alt="V-Neurokafe">
+          </div>
+          <div class="product-thumbnails">
+            <div class="product-thumbnail active">
+              <img src="../assets/images/products/v-neurokafe-portada.png" alt="V-Neurokafe">
+            </div>
+            <div class="product-thumbnail">
+              <img src="../assets/images/products/v-neurokafe-sin-fondo.png" alt="V-Neurokafe">
+            </div>
+            <div class="product-thumbnail">
+              <img src="../assets/images/products/v-neurokafe-modo-de-uso.png" alt="Modo de uso V-Neurokafe">
+            </div>
+          </div>
+        </div>
+
+        <div class="product-info">
+          <div class="product-header">
+            <h1 class="product-name">V-NEUROKAFE</h1>
+            <div class="product-rating">
+              <span class="product-stars">★★★★★</span>
+              <span class="product-reviews">(267 Reseñas)</span>
+            </div>
+          </div>
+
+          <div class="product-price-section">
+            <div class="product-price-row">
+              <span class="product-price">Gs. 399.000</span>
+              <span class="product-price-original">Gs. 450.000</span>
+              <span class="product-discount-badge">Ahorras 11%</span>
+            </div>
+            <p class="product-duration-info">Duración del paquete - Gs. 399.000 - 60 Días</p>
+            <div class="product-total-section">
+              <span class="product-total-label">Total:</span>
+              <span class="product-total-value">Gs. 399.000</span>
+            </div>
+          </div>
+
+          <div class="product-options">
+            <span class="product-options-label">Selecciona la duración:</span>
+            <div class="product-options-grid">
+              <div class="product-option active" data-index="0">
+                <span class="product-option-price">Gs. 399.000</span>
+                <span class="product-option-duration">60 días</span>
+              </div>
+              <div class="product-option" data-index="1">
+                <span class="product-option-price">Gs. 99.000</span>
+                <span class="product-option-duration">15 días</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-actions">
+            <div class="product-quantity">
+              <button class="quantity-btn">-</button>
+              <input type="text" class="quantity-input" value="1" readonly>
+              <button class="quantity-btn">+</button>
+            </div>
+            <button class="btn-cart" title="Agregar al carrito">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 6h15l-1.5 9h-12z"></path>
+                <circle cx="9" cy="20" r="1"></circle>
+                <circle cx="18" cy="20" r="1"></circle>
+                <path d="M6 6L5 3H2"></path>
+              </svg>
+            </button>
+            <button class="btn-order">Realizar Pedido</button>
+          </div>
+
+          <div class="product-timeline">
+            <div class="timeline-item">
+              <div class="timeline-icon">📦</div>
+              <span class="timeline-label">Pedido</span>
+              <span class="timeline-date">DIA 01</span>
+            </div>
+            <span class="timeline-arrow">→</span>
+            <div class="timeline-item">
+              <div class="timeline-icon">✓</div>
+              <span class="timeline-label">Pedido Recibido</span>
+              <span class="timeline-date">DIA 02</span>
+            </div>
+            <span class="timeline-arrow">→</span>
+            <div class="timeline-item">
+              <div class="timeline-icon">🚚</div>
+              <span class="timeline-label">Entregado</span>
+              <span class="timeline-date">DIA 03/04</span>
+            </div>
+          </div>
+
+          <p class="product-shipping-note">(Los pagos para los envios al interior se realizan por adelantado)</p>
+
+          <div class="product-description">
+            <h2 class="product-description-title">DESCRIPCIÓN</h2>
+            <p class="product-description-text">
+              ¿Niebla mental, falta de enfoque y energía que se cae a media mañana? 
+              Neurokafe de Vital Health es el café gourmet adaptógeno que cambia el juego.
+            </p>
+
+            <h3 class="product-features-title">¿Por qué Neurokafe destaca?</h3>
+            <p class="product-description-text">
+              Café de alta calidad enriquecido con adaptógenos naturales como lion's mane, ashwagandha y L-teanina 
+              que mejoran el enfoque mental, la claridad cognitiva y proporcionan energía sostenida sin los nervios del café tradicional.
+            </p>
+
+            <h3 class="product-features-title">Beneficios clave</h3>
+            <ul class="product-features-list">
+              <li>Mejora el enfoque y la concentración mental.</li>
+              <li>Proporciona energía limpia sin nerviosismo.</li>
+              <li>Apoya la función cognitiva y la memoria.</li>
+              <li>Reduce el estrés y la ansiedad.</li>
+            </ul>
+
+            <h3 class="product-features-title">¿Para quién es ideal?</h3>
+            <ul class="product-features-list">
+              <li>Personas que necesitan concentración prolongada.</li>
+              <li>Quienes buscan una alternativa saludable al café.</li>
+              <li>Estudiantes y profesionales de alto rendimiento.</li>
+            </ul>
+
+            <h3 class="product-features-title">Ingredientes:</h3>
+            <p class="product-description-text">Café arábica, lion's mane, ashwagandha, L-teanina, maca.</p>
+
+            <div class="product-tagline">
+              ☕ Neurokafe: café inteligente para mentes brillantes.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="marquee-section">
+    <div class="marquee">
+      <div class="marquee-content">
+        <span class="marquee-item">🚚 Envíos a todo el país</span>
+        <span class="marquee-item">✨ Calidad comprobada</span>
+        <span class="marquee-item">⚡ Entregas Rápidas</span>
+        <span class="marquee-item">📦 Stock Limitado</span>
+        <span class="marquee-item">🌿 100% Natural</span>
+        <span class="marquee-item">💚 Bienestar Garantizado</span>
+        <span class="marquee-item">🚚 Envíos a todo el país</span>
+        <span class="marquee-item">✨ Calidad comprobada</span>
+        <span class="marquee-item">⚡ Entregas Rápidas</span>
+        <span class="marquee-item">📦 Stock Limitado</span>
+        <span class="marquee-item">🌿 100% Natural</span>
+        <span class="marquee-item">💚 Bienestar Garantizado</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="related-products">
+    <div class="container">
+      <h2 class="related-title">CONOCE MAS PRODUCTOS DE ALTA CALIDAD</h2>
+      <div class="related-grid">
+        <div class="related-card">
+          <div class="related-card-image">
+            <img src="../assets/images/products/v-nitro-portada.png" alt="V-Nitro">
+          </div>
+          <div class="related-card-content">
+            <h3 class="related-card-name">V-NITRO</h3>
+            <a href="producto-v-nitro.html" class="related-card-btn">Ver mas</a>
+          </div>
+        </div>
+        <div class="related-card">
+          <div class="related-card-image">
+            <img src="../assets/images/products/v-daily-portada.png" alt="V-Daily">
+          </div>
+          <div class="related-card-content">
+            <h3 class="related-card-name">V-DAILY</h3>
+            <a href="producto-v-daily.html" class="related-card-btn">Ver mas</a>
+          </div>
+        </div>
+        <div class="related-card">
+          <div class="related-card-image">
+            <img src="../assets/images/products/v-curcumax-portada.png" alt="V-Curcumax">
+          </div>
+          <div class="related-card-content">
+            <h3 class="related-card-name">CURCUMAX</h3>
+            <a href="producto-v-curcumax.html" class="related-card-btn">Ver mas</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon">
+              <img src="../assets/images/logo-blanco.png" alt="Paraguay Vital Logo">
+            </div>
+            <span>Paraguay Vital.</span>
+          </div>
+          <p class="footer-description">
+            Productos orgánicos de alta calidad para tu bienestar diario. Hechos en México e importados a Paraguay con ingredientes naturales.
+          </p>
+        </div>
+        <div class="footer-links-section">
+          <h4 class="footer-title">Enlaces Rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Productos</a></li>
+            <li><a href="../index.html#beneficios">Beneficios</a></li>
+            <li><a href="../index.html#testimonios">Testimonios</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-section">
+          <h4 class="footer-title">Nuestros Productos</h4>
+          <ul class="footer-links">
+            <li><a href="producto-te-detox.html">Te-Detox</a></li>
+            <li><a href="producto-v-neurokafe.html">Neurokafe</a></li>
+            <li><a href="producto-s-balance.html">S-Balance</a></li>
+            <li><a href="producto-v-fortyflora.html">V-Fortyflora</a></li>
+            <li><a href="producto-v-nitro.html">V-Nitro</a></li>
+            <li><a href="producto-v-curcumax.html">Curcumax</a></li>
+            <li><a href="producto-v-itaren.html">V-Itaren</a></li>
+            <li><a href="producto-v-daily.html">V-Daily</a></li>
+            <li><a href="producto-v-organex.html">Organex</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-section">
+          <h4 class="footer-title">Contactanos</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Asunción, Paraguay</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path>
+              </svg>
+              <span><a href="https://wa.me/595992389584?text=Tengo%20una%20duda%20que%20quiero%20resolver">+595 992 389584</a></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Paraguay Vital. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="checkout-overlay">
+    <div class="checkout-modal">
+      <button class="checkout-close" aria-label="Cerrar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <div class="checkout-grid">
+        <div class="checkout-form-section">
+          <h2 class="checkout-title">Completa tu pedido</h2>
+          <form class="checkout-form">
+            <div class="form-group">
+              <label class="form-label" for="name">Nombre y Apellido</label>
+              <input type="text" id="name" class="form-input" placeholder="Ej: Sofía Gonzalez" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="city">Ciudad</label>
+              <input type="text" id="city" class="form-input" placeholder="Sajonia, Lambaré, Capiatá" required>
+              <p class="form-hint">Para Gran Asunción es aceptada la ubicación directamente</p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Número de Celular</label>
+              <input type="tel" id="phone" class="form-input" placeholder="0971234567" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="reference">Referencia</label>
+              <input type="text" id="reference" class="form-input" placeholder="Casa reja gris frente una bodega, etc" required>
+            </div>
+            <div class="payment-methods">
+              <label class="form-label">Método de pago</label>
+              <label class="payment-method">
+                <input type="radio" name="payment" value="transferencia" checked>
+                <span class="payment-method-label">Transferencia bancaria</span>
+              </label>
+              <label class="payment-method">
+                <input type="radio" name="payment" value="cash">
+                <span class="payment-method-label">Efectivo</span>
+              </label>
+              <div class="cash-cities" style="display: none;">
+                Disponible en: Asunción, Luque, Villa Elisa, M. R. Alonso, Ñemby, Limpio, San Antonio, Lambaré, Fdo. De La Mora, San Lorenzo, Capiatá
+              </div>
+            </div>
+            <button type="submit" class="btn-submit">Realizar Pedido</button>
+          </form>
+        </div>
+        <div class="checkout-summary">
+          <h3 class="checkout-title">Resumen del pedido</h3>
+          <div class="checkout-products"></div>
+          <div class="checkout-totals">
+            <div class="checkout-total-row total">
+              <span>Total a pagar</span>
+              <span class="checkout-total-value">Gs. 0</span>
+            </div>
+          </div>
+          <p class="checkout-note">
+            Después de completar el formulario vas a ser redirigido automáticamente a WhatsApp para procesar tu pedido.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

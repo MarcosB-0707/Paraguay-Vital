@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paraguay Vital - Productos 100% Naturales de Vital Health</title>
+  <link rel="icon" href="assets/images/logo.png" type="image/x-icon">
+  <meta name="description" content="Paraguay Vital - Distribuidor oficial de Vital Health. Productos 100% naturales para tu bienestar: suplementos, vitaminas y más. Envíos a todo Paraguay.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-logo">
+        <div class="logo-icon">
+          <img src="assets/images/logo.png" alt="Paraguay Vital Logo">
+        </div>
+        <span>Paraguay Vital</span>
+      </a>
+      
+      <div class="navbar-links">
+        <a href="pages/catalogo.html">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      
+      <div class="navbar-actions">
+        <button class="cart-btn" aria-label="Carrito">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 6h15l-1.5 9h-12z"></path>
+            <circle cx="9" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+            <path d="M6 6L5 3H2"></path>
+          </svg>
+          <span class="cart-count" style="display: none;">0</span>
+        </button>
+        <button class="menu-btn" aria-label="Menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== CART DRAWER ==================== -->
+  <div class="cart-overlay"></div>
+  <div class="cart-drawer">
+    <div class="cart-header">
+      <h3 class="cart-title">Tu Carrito</h3>
+      <button class="cart-close" aria-label="Cerrar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-items">
+      <div class="cart-empty">
+        <div class="cart-empty-icon">🛒</div>
+        <p>Tu carrito está vacío</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span class="cart-subtotal-value">Gs. 0</span>
+      </div>
+      <div class="cart-total">
+        <span class="cart-total-label">TOTAL</span>
+        <span class="cart-total-value">Gs. 0</span>
+      </div>
+      <button class="cart-btn-checkout">Realizar Pedido</button>
+      <button class="cart-btn-continue">Seguir comprando</button>
+    </div>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-badge">Productos 100% Naturales de Paraguay</span>
+      <h1 class="hero-title">PARAGUAY VITAL</h1>
+      <p class="hero-subtitle">Tu Bienestar es Nuestra Prioridad</p>
+      <div class="hero-logo">
+        <img src="assets/images/logo.png" alt="Paraguay Vital Logo">
+      </div>
+      <p class="hero-description">
+        Bienestar real comienza con ingredientes reales. Nuestros productos 100% naturales 
+        y de calidad premium están diseñados para apoyar tu salud, energía y equilibrio 
+        de forma simple, segura y efectiva.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== PRODUCTO DEL MES ==================== -->
+  <section class="section product-month">
+    <div class="container">
+      <div class="product-month-grid">
+        <div class="product-month-content">
+          <span class="product-month-label">Producto del mes</span>
+          <h2 class="product-month-title">Te - <span>Detox</span></h2>
+          <p class="product-month-question">¿Cansado de sentirte hinchado/a y sin energía?</p>
+          <p class="product-month-description">
+            Nuestro té <strong>100% natural</strong> elimina toxinas, reduce retención de líquidos, 
+            quita la hinchazón y te devuelve ligereza + vitalidad en días.
+          </p>
+          <ul class="product-month-features">
+            <li>Hojas de malva + jengibre + hierbas premium</li>
+            <li>Digestión ligera y reset corporal real</li>
+            <li>¡Un sorbo diario y te sentís nuevo/a!</li>
+          </ul>
+          <p style="color: var(--color-accent); margin-bottom: 1rem; font-style: italic;">¿Te animás?</p>
+          <div class="product-month-cta">
+            <div class="quantity-selector">
+              <button class="quantity-btn">-</button>
+              <input type="text" class="quantity-input" value="0" readonly>
+              <button class="quantity-btn">+</button>
+            </div>
+            <a href="pages/producto-te-detox.html" class="btn-primary">Ordenar Ya</a>
+          </div>
+        </div>
+        <div class="product-month-image">
+          <img src="assets/images/products/te-detox-portada.png" alt="Té Detox - Paraguay Vital">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRODUCTOS ESTRELLA ==================== -->
+  <section class="section star-products">
+    <div class="container">
+      <h2 class="section-title">Productos Estrella</h2>
+      <p class="section-subtitle">
+        Fórmulas naturales diseñadas para mejorar tu energía, tu enfoque y tu bienestar diario.
+      </p>
+      
+      <div class="products-grid">
+        <!-- S-Balance -->
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/images/products/s-balance-portada.jpg" alt="S-Balance">
+          </div>
+          <div class="product-card-content">
+            <h3 class="product-card-name">S-BALANCE</h3>
+            <p class="product-card-description">
+              ¿Cansado de los altibajos de azúcar, los antojos constantes y los bajones de energía? 
+              S-Balance de Vital Health equilibra tu metabolismo de forma natural.
+            </p>
+            <a href="pages/producto-s-balance.html" class="product-card-btn btn-sbalance">Ordenar ya</a>
+          </div>
+        </div>
+
+        <!-- Neurokafe -->
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/images/products/v-neurokafe-portada.png" alt="Neurokafe">
+          </div>
+          <div class="product-card-content">
+            <h3 class="product-card-name">NEUROKAFE</h3>
+            <p class="product-card-description">
+              ¿Niebla mental, falta de enfoque y energía que se cae a media mañana? 
+              Neurokafe de Vital Health es el café gourmet adaptógeno que cambia el juego.
+            </p>
+            <a href="pages/producto-v-neurokafe.html" class="product-card-btn btn-neurokafe">Ordenar ya</a>
+          </div>
+        </div>
+
+        <!-- V-Fortyflora -->
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/images/products/v-fortyflora-portada.png" alt="V-Fortyflora">
+          </div>
+          <div class="product-card-content">
+            <h3 class="product-card-name">V-FORTYFLORA</h3>
+            <p class="product-card-description">
+              ¿Hinchazón, digestión lenta o defensas bajas? FortyFlora restaura tu intestino 
+              con 40 mil millones de UFC + pre y postbióticos.
+            </p>
+            <a href="pages/producto-v-fortyflora.html" class="product-card-btn btn-fortyflora">Ordenar ya</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BENEFICIOS ==================== -->
+  <section class="section benefits">
+    <div class="container">
+      <h2 class="section-title">Beneficios que Realmente Sentís</h2>
+      <p class="section-subtitle">
+        Nuestras fórmulas están pensadas para mejorar tu energía, tu enfoque y tu bienestar diario sin complicarte la vida.
+      </p>
+      
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">🌿</div>
+          <h3 class="benefit-title">100% Natural</h3>
+          <p class="benefit-description">
+            Ingredientes orgánicos seleccionados cuidadosamente de fuentes sostenibles en México y Sudamérica.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">⚡</div>
+          <h3 class="benefit-title">Energía Sostenida</h3>
+          <p class="benefit-description">
+            Fórmulas diseñadas para darte energía natural sin los altibajos de los productos artificiales.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">💚</div>
+          <h3 class="benefit-title">Bienestar Real</h3>
+          <p class="benefit-description">
+            Resultados que sentirás desde la primera semana. Tu cuerpo te lo agradecerá.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">✓</div>
+          <h3 class="benefit-title">Calidad Garantizada</h3>
+          <p class="benefit-description">
+            Ingredientes orgánicos seleccionados cuidadosamente de fuentes sostenibles en México y Sudamérica.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">🔬</div>
+          <h3 class="benefit-title">Fórmulas Únicas</h3>
+          <p class="benefit-description">
+            Combinaciones exclusivas desarrolladas por expertos en nutrición y bienestar.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">🚚</div>
+          <h3 class="benefit-title">Envíos a Casa</h3>
+          <p class="benefit-description">
+            Recibí tus productos de forma rápida y segura estés donde estés.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ESTADÍSTICAS ==================== -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">+500</div>
+          <div class="stat-label">Clientes Felices</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">98%</div>
+          <div class="stat-label">Satisfacción</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">24/72 hrs</div>
+          <div class="stat-label">Entrega</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIOS ==================== -->
+  <section class="section testimonials">
+    <div class="container">
+      <h2 class="section-title">Resultados Reales</h2>
+      <p class="section-subtitle">
+        Miles de personas en Paraguay ya están disfrutando de los beneficios de nuestros productos orgánicos.
+      </p>
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            El sabor del café me encantó, cero amargura. Desde que lo tomo tengo más energía para esos momentos de estudio.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">N</div>
+            <div>
+              <div class="testimonial-name">Nadia</div>
+              <div class="testimonial-verified">✓ Cliente Verificado</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            Lo recomiendo 100%. Los productos son de excelente calidad y los resultados se notan desde la primera semana.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div>
+              <div class="testimonial-name">Ariel</div>
+              <div class="testimonial-verified">✓ Cliente Verificado</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            Me siento más liviano después de comer gracias al Detox. Mi digestión mejoró muchísimo y tengo más energía.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">Al</div>
+            <div>
+              <div class="testimonial-name">Alfonso</div>
+              <div class="testimonial-verified">✓ Cliente Verificado</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            S-Balance ha hecho maravillas en mi energía. Noto menos antojos y mis niveles de azúcar están más estables y controlados.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">L</div>
+            <div>
+              <div class="testimonial-name">Liz</div>
+              <div class="testimonial-verified">✓ Cliente Verificado</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            Me dio energía y sin ese nerviosismo de los otros cafés, 10 de 10 el café. Lo tomo todas las mañanas y es parte de mi rutina ya.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">O</div>
+            <div>
+              <div class="testimonial-name">Olga</div>
+              <div class="testimonial-verified">✓ Cliente Verificado</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote">"</div>
+          <p class="testimonial-text">
+            FortyFlora ha hecho maravillas en mi digestión. Noto menos hinchazón y mi intestino está más equilibrado y regular.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">C</div>
+            <div>
+              <div class="testimonial-name">Celsa</div>
+              <div class="testimonial-verified">✓ Cliente Verificado</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon">
+              <img src="assets/images/logo-blanco.png" alt="Paraguay Vital Logo">
+            </div>
+            <span>Paraguay Vital.</span>
+          </div>
+          <p class="footer-description">
+            Productos orgánicos de alta calidad para tu bienestar diario. Hechos en México e importados a Paraguay con ingredientes naturales.
+          </p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/share/1M2Dy9QwDD/" aria-label="Facebook" target=_blank><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg></a>
+            <a href="https://www.instagram.com/paraguay_vital?igsh=MTg1aWg1MW13YmxzMQ==" aria-label="Instagram" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg></a>
+            <a href="http://wa.me/+595992389584?text=Hola%21+Quiero+hacer+un+pedido" aria-label="WhatsApp" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+  <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+</svg></a>
+          </div>
+        </div>
+
+        <div class="footer-links-section">
+          <h4 class="footer-title">Enlaces Rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="pages/catalogo.html">Productos</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-section">
+          <h4 class="footer-title">Nuestros Productos</h4>
+          <ul class="footer-links">
+            <li><a href="pages/producto-te-detox.html">Te-Detox</a></li>
+            <li><a href="pages/producto-v-neurokafe.html">Neurokafe</a></li>
+            <li><a href="pages/producto-s-balance.html">S-Balance</a></li>
+            <li><a href="pages/producto-v-fortyflora.html">V-Fortyflora</a></li>
+            <li><a href="pages/producto-v-nitro.html">V-Nitro</a></li>
+            <li><a href="pages/producto-v-curcumax.html">Curcumax</a></li>
+            <li><a href="pages/producto-v-itaren.html">V-Itaren</a></li>
+            <li><a href="pages/producto-v-daily.html">V-Daily</a></li>
+            <li><a href="pages/producto-v-organex.html">Organex</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-section">
+          <h4 class="footer-title">Contactanos</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Asunción, Paraguay</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"></path>
+              </svg>
+              <span><a href="https://wa.me/595992389584?text=Tengo%20una%20duda%20que%20quiero%20resolver">+595 992 389584</a></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Paraguay Vital. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CHECKOUT MODAL ==================== -->
+  <div class="checkout-overlay">
+    <div class="checkout-modal">
+      <button class="checkout-close" aria-label="Cerrar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      
+      <div class="checkout-grid">
+        <div class="checkout-form-section">
+          <h2 class="checkout-title">Completa tu pedido</h2>
+          <form class="checkout-form">
+            <div class="form-group">
+              <label class="form-label" for="name">Nombre y Apellido</label>
+              <input type="text" id="name" class="form-input" placeholder="Ej: Sofía Gonzalez" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="city">Ciudad</label>
+              <input type="text" id="city" class="form-input" placeholder="Sajonia, Lambaré, Capiatá" required>
+              <p class="form-hint">Para Gran Asunción es aceptada la ubicación directamente</p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phone">Número de Celular</label>
+              <input type="tel" id="phone" class="form-input" placeholder="0971234567" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reference">Referencia</label>
+              <input type="text" id="reference" class="form-input" placeholder="Casa reja gris frente una bodega, etc" required>
+            </div>
+
+            <div class="payment-methods">
+              <label class="form-label">Método de pago</label>
+              <label class="payment-method">
+                <input type="radio" name="payment" value="transferencia" checked>
+                <span class="payment-method-label">Transferencia bancaria</span>
+              </label>
+              <label class="payment-method">
+                <input type="radio" name="payment" value="cash">
+                <span class="payment-method-label">Efectivo</span>
+              </label>
+              <div class="cash-cities" style="display: none;">
+                Disponible en: Asunción, Luque, Villa Elisa, M. R. Alonso, Ñemby, Limpio, San Antonio, Lambaré, Fdo. De La Mora, San Lorenzo, Capiatá
+              </div>
+            </div>
+
+            <button type="submit" class="btn-submit">Realizar Pedido</button>
+          </form>
+        </div>
+
+        <div class="checkout-summary">
+          <h3 class="checkout-title">Resumen del pedido</h3>
+          <div class="checkout-products"></div>
+          <div class="checkout-totals">
+            <div class="checkout-total-row total">
+              <span>Total a pagar</span>
+              <span class="checkout-total-value">Gs. 0</span>
+            </div>
+          </div>
+          <p class="checkout-note">
+            Después de completar el formulario vas a ser redirigido automáticamente a WhatsApp para procesar tu pedido.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
